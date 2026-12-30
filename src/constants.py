@@ -181,21 +181,21 @@ SUPERMAN = {
 # Atracciones del área Movie World Studios
 HOTEL_EMBRUJADO = {
     "name": "Hotel Embrujado",
-    "location": (0, 0),
+    "location": (7, 7),
     "area": Area.MOVIE_WORLD
 }
 STUNT_FALL = {
     "name": "Stunt Fall",
-    "location": (0, 0),
+    "location": (4, 4),
     "area": Area.MOVIE_WORLD
 }
 OSO_YOGUI = {
     "name": "Oso Yogui",
-    "location": (0, 0),
+    "location": (5, 3),
     "area": Area.MOVIE_WORLD
 }
 CINE_TOUR = {
     "name": "Cine Tour",
-    "location": (0, 0),
+    "location": (10, 3),
     "area": Area.MOVIE_WORLD
 }
