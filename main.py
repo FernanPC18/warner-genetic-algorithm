@@ -1,10 +1,5 @@
-from src.constants.algorithm_parameters import POPULATION_SIZE
-from src.constants.rides import RIDES
-from src.population import create_initial_population
+from src.warner_genetic_algorithm import main
 
-
-def main():
-    create_initial_population(RIDES, POPULATION_SIZE)
 
 if __name__ == "__main__":
     main()

@@ -1,4 +1,4 @@
-from src.constants.area import Area
+from .area import Area
 
 
 # Nexos entre áreas del parque
