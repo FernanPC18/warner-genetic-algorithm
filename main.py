@@ -1,4 +1,4 @@
-from src.constants.algorythm_parameters import POPULATION_SIZE
+from src.constants.algorithm_parameters import POPULATION_SIZE
 from src.constants.rides import RIDES
 from src.population import create_initial_population
 
