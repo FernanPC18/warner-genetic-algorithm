@@ -1,4 +1,4 @@
-from src.area import Area
+from src.constants.area import Area
 
 
 # Nexos entre áreas del parque
@@ -200,7 +200,7 @@ CINE_TOUR = {
     "area": Area.MOVIE_WORLD
 }
 
-ATTRACTIONS = [
+RIDES = [
     AVENTURA_SCOOBY,
     LOONEYS_CORREO_AEREO,
     PATO_LUCAS_COCHES,
