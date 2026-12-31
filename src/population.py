@@ -5,4 +5,4 @@ def create_initial_population(attractions, population_size):
     for i in range(population_size):
         route = random.sample(attractions, len(attractions))
         population.append(route)
-    return route
+    return population
